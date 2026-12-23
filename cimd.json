@@ -1,0 +1,9 @@
+{
+  "client_id": "https://cdn.jsdelivr.net/gh/Bd1boysss/cimd-probe-1797998872@main/cimd.json",
+  "client_name": "recon-cimd-probe",
+  "redirect_uris": ["https://example.com/cb"],
+  "grant_types": ["authorization_code", "client_credentials"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "scope": "openid profile email"
+}
